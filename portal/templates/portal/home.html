@@ -1,0 +1,151 @@
+{% extends "portal/base.html" %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <h2>Welcome to My Canvas</h2>
+    <p>Your courses, assignments, and grades in one place.</p>
+    <a href="{% url 'courses' %}" class="hero-btn">View my courses</a>
+    {% if not user.is_authenticated %}
+    <a href="{% url 'signup' %}" class="hero-btn">Create an account</a>
+    {% endif %}
+</section>
+<div class="dashboard">
+    <div class="left-col">
+        <section class="card">
+            <h2>Course work</h2>
+            <div class="stats">
+                <div class="stat due">
+                    <span class="num">1</span>
+                    <span class="label">Due</span>
+                </div>
+                <div class="stat missing">
+                    <span class="num">0</span>
+                    <span class="label">Missing</span>
+                </div>
+                <div class="stat submitted">
+                    <span class="num">23</span>
+                    <span class="label">Submitted</span>
+                </div>
+            </div>
+            <div class="assignment">
+                <div class="assignment-icon">&#9998;</div>
+                <div class="assignment-info">
+                    <a href="#" class="assignment-title">Project-1</a>
+                    <p class="assignment-meta">Web Application Development II</p>
+                    <p class="assignment-meta">20 pts</p>
+                </div>
+                <span class="due-badge">11/29/2026 11:59 PM</span>
+            </div>
+        </section>
+        <section class="card">
+            <h2>Course grades</h2>
+
+            <div class="grade-grid">
+                {% for course in courses %}
+                <div class="grade-card">
+                    <div class="grade-top {{ course.color }}"><span class="badge">{{ course.grade }}</span></div>
+                    <div class="grade-body">
+                        <p class="grade-name"><a href="{% url 'course_detail' course.id %}">{{ course.name }}</a></p>
+                        <p class="grade-meta">{{ course.code }}</p>
+                        <p class="grade-meta">{{ course.semester }}</p>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </section>
+        <section class="card">
+            <h2>Progress overview</h2>
+
+            <div class="legend">
+                <span><i class="dot graded"></i> Graded assignments</span>
+                <span><i class="dot submitted-dot"></i> Submitted</span>
+                <span><i class="dot remaining"></i> Remaining</span>
+            </div>
+
+            <div class="progress-item">
+                <h3 class="progress-title">Applied Business Analytics for Decision Making</h3>
+                <p class="progress-meta">1 Graded | 1 Submitted | 0 Remaining</p>
+                <div class="bar">
+                    <div class="seg graded" style="flex: 1;">1</div>
+                    <div class="seg submitted-dot" style="flex: 1;">1</div>
+                </div>
+                <p class="progress-meta">100% complete (2 total)</p>
+            </div>
+
+            <div class="progress-item">
+                <h3 class="progress-title">Data Structure Algorithms (DSA)</h3>
+                <p class="progress-meta">2 Graded | 0 Submitted | 0 Remaining</p>
+                <div class="bar">
+                    <div class="seg graded" style="flex: 2;">2</div>
+                </div>
+                <p class="progress-meta">100% complete (2 total)</p>
+            </div>
+
+            <div class="progress-item">
+                <h3 class="progress-title">Database Systems (RDBMS)</h3>
+                <p class="progress-meta">3 Graded | 0 Submitted | 0 Remaining</p>
+                <div class="bar">
+                    <div class="seg graded" style="flex: 3;">3</div>
+                </div>
+                <p class="progress-meta">100% complete (3 total)</p>
+            </div>
+        </section>
+    </div>
+
+    <div class="right-col">
+        <section class="card">
+            <h2>Announcements</h2>
+            <p class="empty-text">No unread announcements</p>
+        </section>
+        <section class="card">
+            <h2>To Do</h2>
+
+            <div class="todo-item">
+                <span class="todo-type">Announcement</span>
+                <a href="#" class="todo-title">Quiz - 4 Scheduled on Monday | 2 November 2026</a>
+                <p class="todo-meta">Inferential Statistics and Data Visualisation</p>
+                <p class="todo-meta">Posted Oct 29, 2026</p>
+            </div>
+
+            <div class="todo-item">
+                <span class="todo-type">Assignment</span>
+                <a href="#" class="todo-title">Project-1</a>
+                <p class="todo-meta">Web Application Development II</p>
+                <p class="todo-meta">Due Sunday, Nov 29, 2026 at 11:59 PM | 20 points</p>
+            </div>
+        </section>
+        <section class="card">
+            <h2>People</h2>
+
+            <div class="person">
+                <div class="avatar">AS</div>
+                <div class="person-info">
+                    <p class="person-name">Dr. Anil Sharma</p>
+                    <p class="person-meta">Database Systems (RDBMS)</p>
+                    <p class="person-meta">Teacher</p>
+                </div>
+            </div>
+
+            <div class="person">
+                <div class="avatar">PM</div>
+                <div class="person-info">
+                    <p class="person-name">Prof. Priya Mehta</p>
+                    <p class="person-meta">Design Fundamentals I</p>
+                    <p class="person-meta">Teacher</p>
+                </div>
+            </div>
+
+            <div class="person">
+                <div class="avatar">RK</div>
+                <div class="person-info">
+                    <p class="person-name">Rahul Kapoor</p>
+                    <p class="person-meta">Operating System Concepts</p>
+                    <p class="person-meta">Teacher</p>
+                </div>
+            </div>
+        </section>
+    </div>
+</div>
+{% endblock %}

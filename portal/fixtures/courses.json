@@ -1,0 +1,54 @@
+[
+{
+  "model": "portal.course",
+  "pk": 1,
+  "fields": {
+    "name": "Data Structure Algorithms (DSA)",
+    "code": "CSD02C2201",
+    "semester": "2026 Diwali Semester",
+    "color": "blue",
+    "credits": 4,
+    "instructor": "Mohit Singh",
+    "grade": "F"
+  }
+},
+{
+  "model": "portal.course",
+  "pk": 2,
+  "fields": {
+    "name": "Database Systems (RDBMS)",
+    "code": "CSD02C2103",
+    "semester": "2026 Diwali Semester",
+    "color": "pink",
+    "credits": 4,
+    "instructor": "Aditya",
+    "grade": "O"
+  }
+},
+{
+  "model": "portal.course",
+  "pk": 3,
+  "fields": {
+    "name": "Operating System Concepts",
+    "code": "CSD02C2101",
+    "semester": "2026 Diwali Semester",
+    "color": "green",
+    "credits": 4,
+    "instructor": "Mohit Singh",
+    "grade": "A+"
+  }
+},
+{
+  "model": "portal.course",
+  "pk": 4,
+  "fields": {
+    "name": "Web Application Development II",
+    "code": "CSD02C2104",
+    "semester": "2026 Diwali Semester",
+    "color": "purple",
+    "credits": 4,
+    "instructor": "Aaditya",
+    "grade": "A"
+  }
+}
+]
