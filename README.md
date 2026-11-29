@@ -1,8 +1,8 @@
 # My Canvas - Django Learning Portal
 
-**Student:** <Mayank Barak>
-**Roll Number:** <2502140042>
-**Section:** <Cs Ds>
+**Student:** Mayank Barak
+**Roll Number:** 2502140042
+**Section:** Cs Ds
 
 ## Project Objective
 A multi-page Django website that shows how to structure a site with templates,
