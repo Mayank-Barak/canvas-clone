@@ -69,30 +69,3 @@ canvas_clone/
 6. Start the server: `python3 manage.py runserver`
 7. Open `http://127.0.0.1:8000/`
 
-Set `DJANGO_SECRET_KEY` as an environment variable for any real deployment.
-`DEBUG` is `True` for development only.
-
-## Publish the source on GitHub
-This folder is ready to be pushed as a GitHub repository. GitHub Pages cannot
-host this project because Django needs a Python server and a database. To put
-the source code on GitHub after creating an empty repository there, run:
-
-```bash
-git remote add origin https://github.com/YOUR-USERNAME/canvas-clone.git
-git branch -M main
-git push -u origin main
-```
-
-For a live deployment, use a Python host such as Render, Railway, or
-PythonAnywhere, then set a strong `DJANGO_SECRET_KEY`, turn `DEBUG` off, and
-configure the host name in `ALLOWED_HOSTS`.
-
-## Screenshots
-(Add: Home, Courses, Course Detail, Sign Up, Login)
-
-## Known Limitations / Future Improvements
-- Dashboard cards (course work counts, announcements, to-do, people, progress) are static demo content, not stored in the database
-- Course Detail sections (About, Objectives, Weekly Plan, Assessment) use the same sample text for every course
-- The sidebar avatar is a fixed placeholder
-- No password reset, email verification, or per-user course enrolment
-- Future: store assignments and announcements as models and show each student only their own courses
