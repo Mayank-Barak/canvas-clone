@@ -32,6 +32,19 @@ All branding, text, and styling are my own and the site is not official.
 - Header changes between Login/Sign Up and the user's name/Logout
 - Responsive layout for small screens
 
+## Screenshots and Demo
+
+### Home
+![Home page](screenshots/home.png)
+
+### Courses
+![Courses page](screenshots/cources.png)
+
+### Course detail
+![Course detail page](screenshots/course_detail.png)
+
+[Watch the screen recording demo](screen-recordings/canvas-clone%20demo.mov)
+
 ## Navigation Flow
 - Home -> Courses (tab, header, hero button) -> Course Detail (click a course name)
 - Home -> Course Detail (click a course in Course grades)
