@@ -43,6 +43,12 @@ All branding, text, and styling are my own and the site is not official.
 ### Course detail
 ![Course detail page](screenshots/course_detail.png)
 
+### Login
+![Login page](screenshots/login.png)
+
+### Sign Up
+![Sign Up page](screenshots/signup.png)
+
 [Watch the screen recording demo](screen-recordings/canvas-clone%20demo.mov)
 
 ## Navigation Flow

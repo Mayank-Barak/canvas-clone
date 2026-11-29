@@ -1,15 +1,11 @@
-{% load static %}
-<!DOCTYPE html>
-<html lang="en">
+{% extends "portal/base.html" %}
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login</title>
-    <link rel="stylesheet" href="{% static 'portal/css/style.css' %}?v=3">
-</head>
+{% block title %}Login{% endblock %}
+{% block main_class %}auth-main{% endblock %}
+{% block page_heading %}{% endblock %}
+{% block page_tabs %}{% endblock %}
 
-<body class="auth-body">
+{% block content %}
     <div class="auth-card">
         <h2 class="auth-title">My Canvas</h2>
         {% if messages %}
@@ -35,6 +31,4 @@
         <p class="auth-links">New here? <a href="{% url 'signup' %}">Create an account</a></p>
         <p class="auth-links"><a href="{% url 'home' %}">Back to Home</a></p>
     </div>
-</body>
-
-</html>
+{% endblock %}

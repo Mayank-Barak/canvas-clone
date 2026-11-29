@@ -645,8 +645,9 @@ footer {
     text-decoration: underline;
 }
 
-.auth-body {
+.auth-main {
     background: #d2663d;
+    display: flex;
     justify-content: center;
     align-items: flex-start;
     padding: 40px 16px;
