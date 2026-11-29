@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="{% static 'portal/css/style.css' %}?v=3">
 </head>
 
-<body class="{% block body_class %}{% endblock %}">
+<body>
     <aside class="sidebar">
         <div class="sidebar-avatar">MB</div>
         <a href="{% url 'home' %}" title="Dashboard">&#127968;</a>
@@ -32,20 +32,16 @@
             </nav>
         </header>
 
-        <main class="{% block main_class %}{% endblock %}">
-            {% block page_heading %}
+        <main>
             <h1 class="greeting">Hello, {% if user.is_authenticated %}{{ user.first_name }}{% else %}Guest{% endif %}!
             </h1>
-            {% endblock %}
 
-            {% block page_tabs %}
             <div class="tabs">
                 <a href="{% url 'home' %}"
                     class="tab {% if request.resolver_match.url_name == 'home' %}active{% endif %}">Dashboard</a>
                 <a href="{% url 'courses' %}"
                     class="tab {% if request.resolver_match.url_name == 'courses' %}active{% endif %}">Courses</a>
             </div>
-            {% endblock %}
 
             {% block content %}
             {% endblock %}
